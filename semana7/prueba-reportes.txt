@@ -1,0 +1,5 @@
+GET /reportes response:
+[{"id":1,"tipo":"Infraestructura","descripcion":"Daño en alumbrado público"}]
+
+Explicación:
+Al consultar GET /reportes se devuelve el arreglo de reportes almacenados en memoria. Después de enviar el reporte de Infraestructura, la respuesta contiene ese objeto con id, tipo y descripcion.
